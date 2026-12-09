@@ -3,7 +3,7 @@
 ° 📖 Graduated in Systems Analysis and Development (ADS) — FAPESQ/UEPB
 Currently pursuing a Postgraduate degree in Cybersecurity
 
-° 🌱 I’m currently learning C/C++, Java, Javascritp, Python and Rust. 
+° 🌱 I’m currently learning C/C++, Assembly, Python and Rust. 
 
 
 
